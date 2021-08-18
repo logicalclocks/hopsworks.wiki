@@ -1,1 +1,1 @@
-Welcome to the hopsworks wiki!!
+Please refer to the [documentation](https://hopsworks.readthedocs.io/en/latest/overview/overview.html).
